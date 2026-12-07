@@ -1,0 +1,72 @@
+{
+  "(a) Referencia: media del entrenamiento": {
+    "mae_media": 0.08651122640359067,
+    "mae_sd": 0.010473632163115127,
+    "rmse_media": 0.1008408829442471,
+    "r2_media": -0.024356642000013626,
+    "r2_sd": 0.030816060447855495,
+    "mediana_error_abs": 0.08152331821688935,
+    "dif_mae_vs_lasso_media": 0.05133911479608068,
+    "dif_mae_vs_lasso_sd": 0.010352827485386733
+  },
+  "(b) Referencia: ROI realizado = planificado": {
+    "mae_media": 0.03351186334717189,
+    "mae_sd": 0.005043905025591256,
+    "rmse_media": 0.042537437172758,
+    "r2_media": 0.8105483520119435,
+    "r2_sd": 0.05577839030000176,
+    "mediana_error_abs": 0.028172436506473424,
+    "dif_mae_vs_lasso_media": -0.0016602482603381061,
+    "dif_mae_vs_lasso_sd": 0.0015043960211340785
+  },
+  "Lasso (alpha=0,01) [prototipo]": {
+    "mae_media": 0.03517211160751,
+    "mae_sd": 0.004746090137655093,
+    "rmse_media": 0.04403754107663109,
+    "r2_media": 0.7990374091795203,
+    "r2_sd": 0.050416239065234354,
+    "mediana_error_abs": 0.031084953023822783,
+    "dif_mae_vs_lasso_media": 0.0,
+    "dif_mae_vs_lasso_sd": 0.0
+  },
+  "Ridge (alpha=1,0)": {
+    "mae_media": 0.034833634187024544,
+    "mae_sd": 0.006569208048177832,
+    "rmse_media": 0.04522596895007685,
+    "r2_media": 0.7844089077541522,
+    "r2_sd": 0.07178458522873722,
+    "mediana_error_abs": 0.02627645011133761,
+    "dif_mae_vs_lasso_media": -0.0003384774204854499,
+    "dif_mae_vs_lasso_sd": 0.002824656545909005
+  },
+  "Random Forest (300 árboles)": {
+    "mae_media": 0.037316037902879136,
+    "mae_sd": 0.004966496499161465,
+    "rmse_media": 0.0483001216272317,
+    "r2_media": 0.7499689774126448,
+    "r2_sd": 0.09444911856864247,
+    "mediana_error_abs": 0.030337106916364227,
+    "dif_mae_vs_lasso_media": 0.002143926295369139,
+    "dif_mae_vs_lasso_sd": 0.0035862879466912806
+  },
+  "Gradient Boosting (sklearn)": {
+    "mae_media": 0.039393068958594624,
+    "mae_sd": 0.004893648168531282,
+    "rmse_media": 0.05091417250525902,
+    "r2_media": 0.720765840756096,
+    "r2_sd": 0.11106224936126431,
+    "mediana_error_abs": 0.03031000441610824,
+    "dif_mae_vs_lasso_media": 0.004220957351084634,
+    "dif_mae_vs_lasso_sd": 0.003560996306692712
+  },
+  "XGBoost": {
+    "mae_media": 0.03991687660080799,
+    "mae_sd": 0.004821741843105277,
+    "rmse_media": 0.050901632941847616,
+    "r2_media": 0.7255718149554286,
+    "r2_sd": 0.08837416383713027,
+    "mediana_error_abs": 0.03223052826177279,
+    "dif_mae_vs_lasso_media": 0.004744764993297999,
+    "dif_mae_vs_lasso_sd": 0.002825381449026899
+  }
+}
