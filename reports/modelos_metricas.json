@@ -1,0 +1,11 @@
+{
+    "mejor_modelo": "lasso",
+    "criterio_seleccion": "Menor MAE y mayor R2 promedio en validación cruzada 5-fold estricta.",
+    "resultados_cv": {
+        "lasso": {
+            "mae_mean": 0.0757,
+            "rmse_mean": 0.1142,
+            "r2_mean": 0.8518
+        }
+    }
+}

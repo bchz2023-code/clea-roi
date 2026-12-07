@@ -1,0 +1,26 @@
+﻿
+Ruta                                     Length LastWriteTime           
+----                                     ------ -------------           
+\estructura.txt                               0 8/11/2026 1:14:16 p. m. 
+\requirements.txt                           183 8/11/2026 12:46:40 p. m.
+\run_all.py                                 676 8/11/2026 12:46:40 p. m.
+\setup_proyecto.py                        14897 8/11/2026 12:42:29 p. m.
+\app\app.py                                3897 8/11/2026 12:46:40 p. m.
+\data\clea_roi.db                         12288 8/11/2026 12:51:11 p. m.
+\data\processed\dataset_modelado.csv      19641 8/11/2026 12:49:01 p. m.
+\data\processed\features_pln.csv           3669 8/11/2026 12:49:01 p. m.
+\data\raw\proyectos_ex_ante.csv           17065 8/11/2026 12:49:01 p. m.
+\docs\supuestos.md                          994 8/11/2026 12:46:40 p. m.
+\reports\latencia.json                      124 8/11/2026 12:49:28 p. m.
+\reports\modelos_metricas.json              257 8/11/2026 12:49:20 p. m.
+\reports\modelo_final.pkl                  4876 8/11/2026 12:49:20 p. m.
+\reports\priorizacion_resultados.json        39 8/11/2026 12:49:25 p. m.
+\src\clea_roi\benchmark.py                  416 8/11/2026 12:46:40 p. m.
+\src\clea_roi\persistencia.py              1791 8/11/2026 12:46:40 p. m.
+\src\clea_roi\datos\construir_dataset.py   1859 8/11/2026 12:46:40 p. m.
+\src\clea_roi\modelos\entrenar.py          2019 8/11/2026 12:46:40 p. m.
+\src\clea_roi\nlp\extractor.py              382 8/11/2026 12:46:40 p. m.
+\src\clea_roi\priorizacion\mochila.py      1930 8/11/2026 12:46:40 p. m.
+
+
+

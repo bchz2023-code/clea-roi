@@ -1,0 +1,90 @@
+[
+  {
+    "escenario": "50 M COP",
+    "presupuesto": 50000000.0,
+    "n_seleccionados": 1,
+    "gasto": 49631571.13045242,
+    "beneficio_solver": 20762677.362791132,
+    "beneficio_dp": 20762677.362791132,
+    "beneficio_voraz": 19652300.854715012,
+    "brecha_voraz_pct": 5.3479447215513245,
+    "tiempo_s": 0.007913499997812323
+  },
+  {
+    "escenario": "100 M COP",
+    "presupuesto": 100000000.0,
+    "n_seleccionados": 3,
+    "gasto": 98924371.45923567,
+    "beneficio_solver": 41029745.98788757,
+    "beneficio_dp": 41029745.98788757,
+    "beneficio_voraz": 38745800.247708805,
+    "brecha_voraz_pct": 5.566560760217745,
+    "tiempo_s": 0.010766999999759719
+  },
+  {
+    "escenario": "200 M COP",
+    "presupuesto": 200000000.0,
+    "n_seleccionados": 2,
+    "gasto": 198502266.99870104,
+    "beneficio_solver": 85147274.432719,
+    "beneficio_dp": 85147274.432719,
+    "beneficio_voraz": 85147274.432719,
+    "brecha_voraz_pct": 0.0,
+    "tiempo_s": 0.007426599997415906
+  },
+  {
+    "escenario": "400 M COP",
+    "presupuesto": 400000000.0,
+    "n_seleccionados": 5,
+    "gasto": 399776526.1011969,
+    "beneficio_solver": 169786409.2348768,
+    "beneficio_dp": 169696777.66990775,
+    "beneficio_voraz": 165580375.59716636,
+    "brecha_voraz_pct": 2.477249891003918,
+    "tiempo_s": 0.012616199997864896
+  },
+  {
+    "escenario": "10 % del CAPEX total",
+    "presupuesto": 980098720.1277018,
+    "n_seleccionados": 11,
+    "gasto": 978955944.6721892,
+    "beneficio_solver": 412092736.6402032,
+    "beneficio_dp": 412092736.6402032,
+    "beneficio_voraz": 409662979.1845049,
+    "brecha_voraz_pct": 0.5896142396267627,
+    "tiempo_s": 0.02764549999847077
+  },
+  {
+    "escenario": "20 % del CAPEX total",
+    "presupuesto": 1960197440.2554035,
+    "n_seleccionados": 23,
+    "gasto": 1959242529.7190251,
+    "beneficio_solver": 800102122.1415906,
+    "beneficio_dp": 800001841.9499762,
+    "beneficio_voraz": 798209727.4394155,
+    "brecha_voraz_pct": 0.23651914546981437,
+    "tiempo_s": 0.016782299997430528
+  },
+  {
+    "escenario": "30 % del CAPEX total",
+    "presupuesto": 2940296160.3831053,
+    "n_seleccionados": 37,
+    "gasto": 2938677724.580052,
+    "beneficio_solver": 1155565131.7808137,
+    "beneficio_dp": 1155565131.7808137,
+    "beneficio_voraz": 1154117471.5137537,
+    "brecha_voraz_pct": 0.12527725415434496,
+    "tiempo_s": 0.0168924000026891
+  },
+  {
+    "escenario": "50 % del CAPEX total",
+    "presupuesto": 4900493600.638509,
+    "n_seleccionados": 60,
+    "gasto": 4900271302.312021,
+    "beneficio_solver": 1795753025.0694928,
+    "beneficio_dp": 1794827718.7628508,
+    "beneficio_voraz": 1792742522.084366,
+    "brecha_voraz_pct": 0.16764571425462205,
+    "tiempo_s": 0.013559600000007777
+  }
+]
