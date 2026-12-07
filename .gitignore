@@ -4,3 +4,5 @@ __pycache__/
 .env
 .venv/
 venv/
+clea_roi_parche/
+*_backup.py
